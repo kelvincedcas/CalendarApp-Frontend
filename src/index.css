@@ -1,0 +1,140 @@
+@import "tailwindcss";
+@plugin "flowbite-react/plugin/tailwindcss";
+@source "../.flowbite-react/class-list.json";
+
+@theme {
+  --color-primary-50: #f5f3ff;
+  --color-primary-100: #f5f3ff;
+  --color-primary-200: #F0EEF7;
+  --color-primary-300: #D6CFE7;
+  --color-primary-400: #BBB0D8;
+  --color-primary-500: #A092C9;
+  --color-primary-600: #8673BA;
+  --color-primary-700: #6750a4;
+  --color-primary-800: #58448C;
+  --color-primary-900: #4c1d95;
+}
+
+html{
+    font-family: "Work Sans";
+}
+
+.sx-react-calendar-wrapper {
+  max-width: 95vw;
+  margin: auto;
+  height: 85vh;
+  max-height: 85vh;
+}
+
+.loader, .loader:before, .loader:after {
+  border-radius: 50%;
+  width: 1.5em;
+  height: 1.5em;
+  animation-fill-mode: both;
+  animation: bblFadInOut 1.8s infinite ease-in-out;
+}
+.loader {
+  color: #FFF;
+  font-size: 5px;
+  position: relative;
+  text-indent: -9999em;
+  transform: translateZ(0);
+  transform: translateY(-12px);
+  animation-delay: -0.16s;
+}
+.loader:before,
+.loader:after {
+  content: '';
+  position: absolute;
+  top: 0;
+}
+.loader:before {
+  left: -2.5em;
+  animation-delay: -0.32s;
+}
+.loader:after {
+  left: 2.5em;
+}
+
+@keyframes bblFadInOut {
+  0%, 80%, 100% { box-shadow: 0 2.5em 0 -1.3em }
+  40% { box-shadow: 0 2.5em 0 0 }
+}
+
+.loader-checking {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  display: block;
+  margin:15px auto;
+  position: relative;
+  background: #ebebeb;
+  box-shadow: -20px 0 #ebebeb, 20px 0 #ebebeb;
+  box-sizing: border-box;
+  animation: shadowPulse 2s linear infinite;
+}
+
+@keyframes shadowPulse {
+  33% {
+    background: #ebebeb;
+    box-shadow: -20px 0 #58448C, 20px 0 #ebebeb;
+  }
+  66% {
+    background: #58448C;
+    box-shadow: -20px 0 #ebebeb, 20px 0 #ebebeb;
+  }
+  100% {
+    background: #ebebeb;
+    box-shadow: -20px 0 #ebebeb, 20px 0 #58448C;
+  }
+}
+
+.checkmark__circle {
+  stroke-dasharray: 166;
+  stroke-dashoffset: 166;
+  stroke-width: 2;
+  stroke-miterlimit: 10;
+  stroke: #046C4E;
+  fill: none;
+  animation: stroke 0.6s cubic-bezier(0.65, 0, 0.45, 1) forwards;
+}
+
+.checkmark {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: block;
+  stroke-width: 2;
+  stroke: #fff;
+  stroke-miterlimit: 10;
+  margin: 0 auto;
+  box-shadow: inset 0px 0px 0px #046C4E;
+  animation: fill .4s ease-in-out .4s forwards, scale .3s ease-in-out .9s both;
+}
+
+.checkmark__check {
+  transform-origin: 50% 50%;
+  stroke-dasharray: 48;
+  stroke-dashoffset: 48;
+  animation: stroke 0.3s cubic-bezier(0.65, 0, 0.45, 1) 0.8s forwards;
+}
+
+@keyframes stroke {
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+@keyframes scale {
+  0%, 100% {
+    transform: none;
+  }
+  50% {
+    transform: scale3d(1.1, 1.1, 1);
+  }
+}
+@keyframes fill {
+  100% {
+    box-shadow: inset 0px 0px 0px 30px #046C4E;
+  }
+}
+    
