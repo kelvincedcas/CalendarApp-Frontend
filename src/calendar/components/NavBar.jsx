@@ -22,7 +22,7 @@ export const NavBar = () => {
     >
       <NavbarBrand>
         <div className="flex gap-2 items-center">
-              <h4 className="text-[#6750a4] font-semibold">CalendarApp</h4>
+              <h4 className="text-primary-700 font-semibold">CalendarApp</h4>
               <CalendarDateRangeIcon className="size-5"/>
             </div>
       </NavbarBrand>

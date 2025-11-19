@@ -26,14 +26,14 @@ export const EventModal = {
             </div>
             <div className="flex items-center gap-2">
                 <button 
-                    className="hover:text-[#6750a4] transition-all duration-200 hover:scale-110 focus:scale-110 active:scale-110 focus:text-[#6750a4] active:text-[#6750a4]"
+                    className="hover:text-primary-700 transition-all duration-200 hover:scale-110 focus:scale-110 active:scale-110 focus:text-primary-700 active:text-primary-700"
                     onClick={onClickUpdateEvent}
                 >
                     <PencilSquareIcon className="size-5"/>
                 </button>
                 
                 <button 
-                    className="hover:text-red-700 transition-all duration-200 hover:scale-110 focus:scale-110 active:scale-110 focus:text-[#6750a4] active:text-red-700"
+                    className="hover:text-red-700 transition-all duration-200 hover:scale-110 focus:scale-110 active:scale-110 focus:text-primary-700 active:text-red-700"
                     onClick={onClickDeleteEvent}
                 >
                     <TrashIcon className="size-5"/>

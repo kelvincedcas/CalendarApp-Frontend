@@ -191,7 +191,7 @@ export const EventBigModal = () => {
                       />
                       <input 
                         type="time" 
-                        className="bg-gray-50 border-1 border-gray-300 rounded-lg px-2.5 text-gray-900 text-sm min-w-30 leading-none focus:border-[#8673BA] focus:ring-[#8673BA]"
+                        className="bg-gray-50 border-1 border-gray-300 rounded-lg px-2.5 text-gray-900 text-sm min-w-30 leading-none focus:border-primary-600 focus:ring-primary-600"
                         value={startTime}
                         onChange={(event) => onTimeChange(event, 'start')}
                         />
@@ -215,7 +215,7 @@ export const EventBigModal = () => {
                       />
                       <input 
                         type="time" 
-                        className="bg-gray-50 border-1 border-gray-300 rounded-lg px-2.5 text-gray-900 text-sm min-w-30 leading-none focus:border-[#8673BA] focus:ring-[#8673BA]"
+                        className="bg-gray-50 border-1 border-gray-300 rounded-lg px-2.5 text-gray-900 text-sm min-w-30 leading-none focus:border-primary-600 focus:ring-primary-600"
                         value={endTime}
                         onChange={(event) => onTimeChange(event, 'end')}
                         />
